@@ -8,3 +8,6 @@ def show():
         print(f"{i}. {q}")
 if __name__ == "__main__":
     show()
+def count():
+    print(f"Total quotes: {len(quotes)}")
+count()
